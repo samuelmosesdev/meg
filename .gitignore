@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.output/
+.vercel/
+.nitro/
+.tanstack/
+.data/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+screenshots/

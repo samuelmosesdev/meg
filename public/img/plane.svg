@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="1280" height="480">
+<defs>
+ <linearGradient id="fus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e9eef2"/><stop offset="1" stop-color="#c3d0da"/></linearGradient>
+ <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9c8d4"/><stop offset="1" stop-color="#8ea4b5"/></linearGradient>
+</defs>
+<!-- far wing -->
+<path d="M330 92 L292 48 L336 48 L410 90 Z" fill="#a9bac8"/>
+<!-- far tail stab -->
+<path d="M96 96 L52 78 L96 76 L150 92 Z" fill="#a9bac8"/>
+<!-- tail fin -->
+<path d="M66 104 C60 80 52 56 40 26 L96 26 C118 56 138 78 170 94 Z" fill="#1e4d6b"/>
+<path d="M40 26 L96 26 L90 38 L46 38 Z" fill="#e8963a"/>
+<!-- fuselage -->
+<path d="M52 108 C52 90 84 80 140 80 L478 80 C540 80 590 100 612 116 C590 134 540 144 478 144 L140 144 C84 144 52 128 52 108 Z" fill="url(#fus)"/>
+<!-- cheat line -->
+<path d="M70 124 L560 128 C580 128 596 124 606 119 C586 134 540 140 478 140 L140 140 C100 140 74 134 70 124Z" fill="#1e4d6b" opacity=".9"/>
+<path d="M120 118 L520 122" stroke="#e8963a" stroke-width="5" stroke-linecap="round"/>
+<!-- cockpit -->
+<path d="M548 94 C566 96 584 104 596 112 L552 112 Z" fill="#14364c"/>
+<!-- windows -->
+<g fill="#14364c"><circle cx="190" cy="102" r="4.2"/><circle cx="212" cy="102" r="4.2"/><circle cx="234" cy="102" r="4.2"/><circle cx="256" cy="102" r="4.2"/><circle cx="278" cy="102" r="4.2"/><circle cx="300" cy="102" r="4.2"/><circle cx="322" cy="102" r="4.2"/><circle cx="344" cy="102" r="4.2"/><circle cx="366" cy="102" r="4.2"/><circle cx="388" cy="102" r="4.2"/><circle cx="410" cy="102" r="4.2"/><circle cx="432" cy="102" r="4.2"/><circle cx="454" cy="102" r="4.2"/><circle cx="476" cy="102" r="4.2"/></g>
+<!-- cargo door -->
+<rect x="130" y="90" width="52" height="30" rx="3" fill="none" stroke="#8ea4b5" stroke-width="2"/>
+<!-- MEG livery -->
+<text x="300" y="120" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="22" fill="#1e4d6b" letter-spacing="4" opacity="0">MEG</text>
+<!-- near wing -->
+<path d="M352 126 L262 214 L322 214 L458 128 Z" fill="url(#wing)"/>
+<path d="M262 214 L322 214 L326 208 L270 208Z" fill="#e8963a"/>
+<!-- near tail stab -->
+<path d="M100 118 L40 150 L100 150 L162 124 Z" fill="url(#wing)"/>
+<!-- engine -->
+<g>
+ <rect x="318" y="150" width="86" height="34" rx="17" fill="#f4f7f9"/>
+ <rect x="318" y="150" width="20" height="34" rx="10" fill="#14364c"/>
+ <rect x="326" y="158" width="6" height="18" rx="3" fill="#6e8497"/>
+ <rect x="344" y="168" width="54" height="8" rx="4" fill="#c3d0da"/>
+</g>
+</svg>
