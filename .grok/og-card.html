@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: "LibSerif";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "LibSerif";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: "LibSans";
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #F3F0E8;
+  }
+  .card {
+    position: relative;
+    width: 1200px;
+    height: 630px;
+    background: #F3F0E8;
+    color: #14202B;
+    overflow: hidden;
+  }
+  .wash {
+    position: absolute;
+    inset: 0;
+  }
+  .frame {
+    position: absolute;
+    inset: 28px;
+    border: 1.5px solid #1E4D6B;
+    pointer-events: none;
+  }
+  .frame-inner {
+    position: absolute;
+    inset: 34px;
+    border: 1px solid rgba(30, 77, 107, 0.28);
+    pointer-events: none;
+  }
+  .lockup {
+    position: absolute;
+    left: 120px;
+    right: 120px;
+    top: 50%;
+    transform: translateY(-52%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .mark {
+    width: 176px;
+    height: 76px;
+    display: block;
+    margin: 0 0 26px;
+  }
+  .meg {
+    margin: 0;
+    font-family: "LibSerif", "Liberation Serif", serif;
+    font-weight: 700;
+    font-size: 196px;
+    line-height: 0.8;
+    letter-spacing: 0.06em;
+    color: #14202B;
+  }
+  .freight {
+    margin: 20px 0 0;
+    font-family: "LibSerif", "Liberation Serif", serif;
+    font-weight: 400;
+    font-size: 50px;
+    line-height: 1;
+    letter-spacing: 0.22em;
+    text-indent: 0.22em;
+    color: #1E4D6B;
+  }
+  .rule {
+    width: 72px;
+    height: 2px;
+    margin: 26px 0 20px;
+    background: #1E4D6B;
+  }
+  .sub {
+    margin: 0;
+    font-family: "LibSans", "Liberation Sans", sans-serif;
+    font-weight: 400;
+    font-size: 26px;
+    line-height: 1.2;
+    letter-spacing: 0.012em;
+    color: #14202B;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <svg class="wash" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M150 455C340 250 620 175 1050 230" fill="none" stroke="#1E4D6B" stroke-opacity="0.28" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="150" cy="455" r="7" fill="#1E4D6B" fill-opacity="0.4"/>
+      <circle cx="1050" cy="230" r="7" fill="#1E4D6B" fill-opacity="0.4"/>
+    </svg>
+    <div class="frame"></div>
+    <div class="frame-inner"></div>
+    <div class="lockup">
+      <svg class="mark" viewBox="0 0 148 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M10 50C38 12 92 8 138 26" fill="none" stroke="#1E4D6B" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="10" cy="50" r="5.5" fill="#1E4D6B"/>
+        <circle cx="138" cy="26" r="5.5" fill="#1E4D6B"/>
+      </svg>
+      <p class="meg">MEG</p>
+      <p class="freight">FREIGHT</p>
+      <div class="rule"></div>
+      <p class="sub">Nigeria to the United States, door to door</p>
+    </div>
+  </div>
+</body>
+</html>

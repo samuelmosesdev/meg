@@ -1,0 +1,17 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.codeActionsOnSave": { "source.fixAll.eslint": "explicit" },
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.preferences.importModuleSpecifier": "non-relative",
+  "files.exclude": { "**/.data": true },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/.vercel": true,
+    "**/.tanstack": true,
+    "src/routeTree.gen.ts": true,
+    "package-lock.json": true
+  },
+  "files.watcherExclude": { "**/.data/**": true, "**/node_modules/**": true },
+  "tailwindCSS.experimental.classRegex": [["cn\\(([^)]*)\\)", "[\"'`]([^\"'`]*).*?[\"'`]"]]
+}
