@@ -1,3 +1,8 @@
+# meg
+Mindful EATS AND GOODS LIMITED
+
+---
+
 # MEG Freight
 
 Nigeria → USA air freight platform: item checker, booking with declarations, cargo intake and weighing,
@@ -95,3 +100,4 @@ ignore locally, but keep them if you redeploy there: `.grok/`, `server/`, `scrip
 `docs/grok-sandbox/`. `npm run test:platform` exercises that scaffolding; several of those tests fail by
 design on this customised project (they assert the pristine template — auth off, default share card,
 `AGENTS.md` at the repo root), so they are not part of `npm test`.
+

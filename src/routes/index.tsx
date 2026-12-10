@@ -61,9 +61,7 @@ function Home() {
               ))}
             </dl>
           </div>
-          <Reveal delay={120}>
-            <HeroScene airOpen={catalog.flags.airOpen} />
-          </Reveal>
+          <HeroScene airOpen={catalog.flags.airOpen} />
         </section>
 
         <section className="mx-auto grid max-w-6xl gap-3 px-4 sm:grid-cols-3 sm:px-6">

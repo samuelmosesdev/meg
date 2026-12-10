@@ -110,7 +110,18 @@ async function createPgliteSql(): Promise<Sql> {
   // One instance per process, shared across HMR module instances, so data
   // survives source edits. In-memory unless a data dir is set (see below).
   globalRef.__pgliteInstance__ ??= (async () => {
-    const { PGlite } = await import("@electric-sql/pglite");
+    const [{ PGlite }, { readFile }, { createRequire }, { dirname, join }] = await Promise.all([
+      import("@electric-sql/pglite"),
+      import("node:fs/promises"),
+      import("node:module"),
+      import("node:path"),
+    ]);
+    const pgliteDist = dirname(createRequire(import.meta.url).resolve("@electric-sql/pglite"));
+    const [fsBundle, pgliteWasm, initdbWasm] = await Promise.all([
+      readFile(join(pgliteDist, "pglite.data")),
+      readFile(join(pgliteDist, "pglite.wasm")),
+      readFile(join(pgliteDist, "initdb.wasm")),
+    ]);
     // Local dev persists to .data/pglite so accounts and bookings survive restarts.
     // Override with PGLITE_DATA_DIR=<path>, or PGLITE_DATA_DIR=memory for a throwaway DB.
     const configured = process.env.PGLITE_DATA_DIR?.trim();
@@ -125,6 +136,9 @@ async function createPgliteSql(): Promise<Sql> {
     }
     const pg = new PGlite({
       ...(dataDir ? { dataDir } : {}),
+      fsBundle: new Blob([new Uint8Array(fsBundle)]),
+      pgliteWasmModule: await WebAssembly.compile(pgliteWasm),
+      initdbWasmModule: await WebAssembly.compile(initdbWasm),
       parsers: {
         [OID_INT8]: Number,
         [OID_DATE]: identity,
